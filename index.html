@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dr. T. Priyanka | Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Favicon -->
+<link rel="icon" type="image/png" href="favicon.png">
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- External CSS -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg fixed-top shadow-sm" role="navigation" aria-label="Primary Navigation">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">Dr. Priyanka</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+            aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+        <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+        <li class="nav-item"><a class="nav-link" href="#publications">Publications</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HERO / PROFILE ================= -->
+<header class="container section" aria-labelledby="introHeading">
+  <div class="row align-items-center">
+    <div class="col-md-4 text-center">
+      <img src="profile.jpg" alt="Profile photo of Dr. T. Priyanka" class="profile-pic" aria-hidden="false">
+    </div>
+    <div class="col-md-8">
+      <h1 id="introHeading">Dr. T. Priyanka</h1>
+      <p class="text-muted mb-2">Assistant Professor | Computer Science & Engineering</p>
+      <p>Ph.D. in Computer Science and Systems Engineering<br>KLH (Deemed to be University), Hyderabad</p>
+      <a href="#about" class="btn btn-accent mt-2">Read More</a>
+    </div>
+  </div>
+</header>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="container section" aria-labelledby="aboutHeading">
+  <h2 id="aboutHeading">About Me</h2>
+  <p>I am an Assistant Professor with over ten years of teaching and research experience. I hold a Ph.D. from Andhra University and specialize in Artificial Intelligence, Machine Learning, Natural Language Processing, and Computer Vision. I am passionate about mentoring students and contributing to high-quality research.</p>
+</section>
+
+<!-- ================= EDUCATION ================= -->
+<section id="education" class="container section" aria-labelledby="eduHeading">
+  <h2 id="eduHeading">Educational Qualifications</h2>
+  <ul>
+    <li>Ph.D -- Computer Science & Systems Engineering, Andhra University</li>
+    <li>M.Tech -- AI & Robotics, Andhra University (89.4%)</li>
+    <li>B.Tech --  Computer Science, JNTU Kakinada (77.83%)</li>
+  </ul>
+</section>
+
+<!-- ================= EXPERIENCE & PUBLICATIONS ================= -->
+<section id="experience" class="container section" aria-labelledby="profileHeading">
+  <h2 id="profileHeading">Academic Profile</h2>
+  <div class="accordion" role="tablist">
+
+    <div class="accordion-item">
+      <h3 class="accordion-header" id="experienceHeader">
+        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#expPanel"
+                aria-expanded="true" aria-controls="expPanel">
+          Professional Experience
+        </button>
+      </h3>
+      <div id="expPanel" class="accordion-collapse collapse show" role="region" aria-labelledby="experienceHeader">
+        <div class="accordion-body">
+          Assistant Professor, KLH University (2024 – Present)<br>
+          Assistant Professor, Vasavi College of Engineering (2022 – 2024)<br>
+          Assistant Professor, Gudlavalleru Engineering College (2013 – 2022)
+        </div>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <h3 class="accordion-header" id="publicationsHeader">
+        <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#pubPanel"
+                aria-expanded="false" aria-controls="pubPanel">
+          Research Publications
+        </button>
+      </h3>
+      <div id="pubPanel" class="accordion-collapse collapse" role="region" aria-labelledby="publicationsHeader">
+        <div class="accordion-body">
+          Elsevier (2024) – Melanoma Classification using ST-JGCN<br>
+          Springer (2023) – Opinionated Abstractive Summarization<br>
+          JATIT (2023) – Attention-based QA Models
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="container section text-center" aria-labelledby="contactHeading">
+  <h2 id="contactHeading">Contact Me</h2>
+  <button class="btn btn-outline-danger mt-3" data-bs-toggle="collapse" data-bs-target="#contactInfo"
+          aria-expanded="false" aria-controls="contactInfo">
+    Show Contact Information
+  </button>
+
+  <div id="contactInfo" class="collapse mt-4" role="region" aria-live="polite" aria-label="Contact details of Dr. T. Priyanka">
+    <p><span role="img" aria-label="Email">📧</span> <a href="mailto:priyadatta24986@gmail.com">priyadatta24986@gmail.com</a></p>
+    <p><span role="img" aria-label="Phone">📞</span> <a href="tel:+919014272890">+91 9014272890</a></p>
+    <p><span role="img" aria-label="Location">📍</span> Hyderabad, India</p>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="container section text-center">
+  <p>© 2026 Dr. T. Priyanka</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
